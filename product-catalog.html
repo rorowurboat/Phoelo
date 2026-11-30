@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main-style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Phoelo Logo">
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product-catalog.html">Products</a>
+            <a href="contact-us.html">Contact</a>
+        </nav>
+
+        <a href="cart.html" class="cart-icon" aria-label="Shopping Cart">
+            <img src="IMAGES/carticon.png" alt="Shopping Cart">
+        </a>
+    </header>
+
+    <!-- PRODUCT FILTERS -->
+    <section class="catalog-section">
+        <div class="filter-heading">
+            <h2>Our Bags</h2>
+            <button id="reset-filters" type="button">Reset Filters</button>
+        </div>
+
+        <div class="filters">
+            <label>
+                Color
+                <select id="color-filter">
+                    <option value="all">All Colors</option>
+                    <option value="pink">Pink</option>
+                    <option value="cream">Cream</option>
+                    <option value="blue">Blue</option>
+                    <option value="purple">Purple</option>
+                    <option value="green">Green</option>
+                    <option value="silver">Silver</option>
+                </select>
+            </label>
+
+            <label>
+                Bag Type
+                <select id="type-filter">
+                    <option value="all">All Types</option>
+                    <option value="baguette">Baguette</option>
+                    <option value="hobo">Hobo</option>
+                    <option value="barrel">Barrel</option>
+                </select>
+            </label>
+
+        </div>
+
+        <p id="product-count" class="product-count">36 pieces to explore</p>
+
+        <div class="product-container">
+
+            <div class="product-card pink hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_1.png" alt="Pearl Crescent">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 01</p>
+                    <h3>Pearl Crescent</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,800</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card cream baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_2.png" alt="Champagne Buckle">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 02</p>
+                    <h3>Champagne Buckle</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,200</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card blue baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_3.png" alt="Aqua Gloss">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 03</p>
+                    <h3>Aqua Gloss</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,000</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card pink baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_4.png" alt="Blush Buckle Muse">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 04</p>
+                    <h3>Blush Buckle Muse</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,100</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card silver baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_5.png" alt="Silver Prism">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 05</p>
+                    <h3>Silver Prism</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,700</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card purple baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_6.png" alt="Violet Chain">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 06</p>
+                    <h3>Violet Chain</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱2,600</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card green baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_7.png" alt="Pistachio Pearl">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 07</p>
+                    <h3>Pistachio Pearl</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱1,600</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card purple hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_8.png" alt="Lavender Loop">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 08</p>
+                    <h3>Lavender Loop</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,500</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card green baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_9.png" alt="Mint Croc">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 09</p>
+                    <h3>Mint Croc</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,300</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card cream barrel">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_10.png" alt="Buttercream Luxe">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 10</p>
+                    <h3>Buttercream Luxe</h3>
+                    <p class="product-type">Barrel</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱5,000</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card blue hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_11.png" alt="Ice Blue">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 11</p>
+                    <h3>Ice Blue</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱2,000</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card green hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_12.png" alt="Jade Chain">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 12</p>
+                    <h3>Jade Chain</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱3,200</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card silver baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_13.png" alt="Starlight Buckle">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 13</p>
+                    <h3>Starlight Buckle</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,000</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card purple baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_14.png" alt="Amethyst Charm">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 14</p>
+                    <h3>Amethyst Charm</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱3,300</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card purple hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_15.png" alt="Lilac Bow">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 15</p>
+                    <h3>Lilac Bow</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱5,000</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card green hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_16.png" alt="Seafoam Charm">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 16</p>
+                    <h3>Seafoam Charm</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱1,900</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card cream hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_17.png" alt="Ivory Ribbon">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 17</p>
+                    <h3>Ivory Ribbon</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱3,000</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card blue hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_18.png" alt="Cobalt Buckle">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 18</p>
+                    <h3>Cobalt Buckle</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱1,200</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card green hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_19.png" alt="Lime Luxe">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 19</p>
+                    <h3>Lime Luxe</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱1,300</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card cream baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_20.png" alt="Pearl Princess">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 20</p>
+                    <h3>Pearl Princess</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱3,100</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card purple hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_21.png" alt="Orchid Slouch">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 21</p>
+                    <h3>Orchid Slouch</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱1,800</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card pink barrel">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_22.png" alt="Rose Ribbon">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 22</p>
+                    <h3>Rose Ribbon</h3>
+                    <p class="product-type">Barrel</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱2,800</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card blue baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_23.png" alt="Skyline Ring">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 23</p>
+                    <h3>Skyline Ring</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱1,500</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card cream hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_24.png" alt="Creamy Gold">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 24</p>
+                    <h3>Creamy Gold</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,900</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card pink hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_25.png" alt="Pink Siren">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 25</p>
+                    <h3>Pink Siren</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱1,900</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card silver hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_26.png" alt="Liquid Silver">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 26</p>
+                    <h3>Liquid Silver</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱3,000</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card green baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_27.png" alt="Olive Opal">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 27</p>
+                    <h3>Olive Opal</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱5,000</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card pink baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_28.png" alt="Sugarplum Stud">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 28</p>
+                    <h3>Sugarplum Stud</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱2,800</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card silver baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_29.png" alt="Moonlight Chain">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 29</p>
+                    <h3>Moonlight Chain</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱2,000</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card blue hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_30.png" alt="Sapphire Pocket">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 30</p>
+                    <h3>Sapphire Pocket</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,300</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card silver hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_31.png" alt="Mercury Mini">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 31</p>
+                    <h3>Mercury Mini</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱1,800</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card purple hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_32.png" alt="Iris Fold">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 32</p>
+                    <h3>Iris Fold</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱3,100</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card blue barrel">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_33.png" alt="Denim Dazzle">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 33</p>
+                    <h3>Denim Dazzle</h3>
+                    <p class="product-type">Barrel</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱3,400</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card pink baguette">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_34.png" alt="Peony Patent">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 34</p>
+                    <h3>Peony Patent</h3>
+                    <p class="product-type">Baguette</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱3,400</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card cream barrel">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_35.png" alt="Vanilla Vault">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 35</p>
+                    <h3>Vanilla Vault</h3>
+                    <p class="product-type">Barrel</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,100</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+
+            <div class="product-card silver hobo">
+                <div class="product-image">
+                    <img src="PHOELO_BAGS/BAG_36.png" alt="Chrome Kiss">
+                </div>
+                <div class="product-info">
+                    <p class="product-number">PHOELO EDIT / 36</p>
+                    <h3>Chrome Kiss</h3>
+                    <p class="product-type">Hobo</p>
+                </div>
+                <div class="product-bottom">
+                    <span>₱4,500</span>
+                    <button class="add-to-cart" type="button">Add to Cart +</button>
+                </div>
+            </div>
+        </div>
+        <p id="no-products" class="no-products">No bags match those filters. Try another combination.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Phoelo Logo">
+                </a>
+                <p>CARRY YOUR STYLE. MAKE IT YOURS.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>EXPLORE</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>YOUR PHOELO</h3>
+                <a href="cart.html">Shopping Cart</a>
+                <a href="mailto:phoelo@example.com">Send us an email</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PHOELO. All rights reserved.</p>
+            <p>MADE FOR YOUR EVERYDAY STATEMENT ♡</p>
+        </div>
+    </footer>
+
+    <script>
+        // FILTER PRODUCTS
+        let colorFilter = document.getElementById("color-filter");
+        let typeFilter = document.getElementById("type-filter");
+        let resetButton = document.getElementById("reset-filters");
+
+        let productCards = document.querySelectorAll(".product-card");
+        let noProducts = document.getElementById("no-products");
+
+        function filterProducts() {
+            let shownProducts = 0;
+
+            for (let i = 0; i < productCards.length; i++) {
+                let card = productCards[i];
+
+                let colorMatch = colorFilter.value == "all" || card.classList.contains(colorFilter.value);
+                let typeMatch = typeFilter.value == "all" || card.classList.contains(typeFilter.value);
+
+                if (colorMatch && typeMatch) {
+                    card.style.display = "block";
+                    shownProducts++;
+                } else {
+                    card.style.display = "none";
+                }
+            }
+
+            if (shownProducts == 0) {
+                noProducts.style.display = "block";
+            } else {
+                noProducts.style.display = "none";
+            }
+        }
+
+        colorFilter.addEventListener("change", filterProducts);
+        typeFilter.addEventListener("change", filterProducts);
+
+        resetButton.addEventListener("click", function () {
+            colorFilter.value = "all";
+            typeFilter.value = "all";
+            filterProducts();
+        });
+
+
+
+
+        // ADD PRODUCTS TO THE CART
+        let addButtons = document.querySelectorAll(".add-to-cart");
+
+        for (let i = 0; i < addButtons.length; i++) {
+            addButtons[i].addEventListener("click", function () {
+                let card = addButtons[i].parentElement.parentElement;
+
+                let productName = card.querySelector("h3").textContent;
+                let productType = card.querySelector(".product-type").textContent;
+                let productPrice = card.querySelector(".product-bottom span").textContent;
+                let productImage = card.querySelector("img").getAttribute("src");
+
+                let product = {
+                    name: productName,
+                    type: productType,
+                    price: productPrice,
+                    image: productImage
+                };
+
+                let cart = JSON.parse(localStorage.getItem("cart")) || [];
+                cart.push(product);
+                localStorage.setItem("cart", JSON.stringify(cart));
+
+                alert(productName + " added to your cart!");
+            });
+        }
+    </script>
+</body>
+
+</html>

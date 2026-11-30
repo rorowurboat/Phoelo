@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="main-style.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Phoelo Logo">
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="product-catalog.html">Products</a>
+            <a href="contact-us.html">Contact</a>
+        </nav>
+
+        <a href="cart.html" class="cart-icon" aria-label="Shopping Cart">
+            <img src="IMAGES/carticon.png" alt="Shopping Cart">
+        </a>
+    </header>
+
+    <!-- CART HEADING -->
+    <section class="page-heading cart-heading">
+        <p class="eyebrow">YOUR PHOELO PICKS</p>
+        <h1>Your shopping <em>bag.</em></h1>
+        <p>All your favorites, gathered in one place.</p>
+    </section>
+
+    <!-- CART CONTENT -->
+    <main class="cart-section">
+        <div id="cart-container"></div>
+
+        <div class="cart-summary">
+            <p>ORDER TOTAL</p>
+            <h2>₱<span id="total-price">0</span></h2>
+            <a href="product-catalog.html" class="continue-shopping">Continue Shopping ↗</a>
+            <button id="place-order" type="button">Place Order</button>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Phoelo Logo">
+                </a>
+                <p>CARRY YOUR STYLE. MAKE IT YOURS.</p>
+            </div>
+            <div class="footer-column">
+                <h3>EXPLORE</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-column">
+                <h3>YOUR PHOELO</h3>
+                <a href="cart.html">Shopping Cart</a>
+                <a href="mailto:phoelo@example.com">Send us an email</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 PHOELO. All rights reserved.</p>
+            <p>MADE FOR YOUR EVERYDAY STATEMENT ♡</p>
+        </div>
+    </footer>
+
+    <script>
+        // GET THE SAVED CART
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        let cartContainer = document.getElementById("cart-container");
+        let totalPrice = 0;
+
+        // SHOW THE PRODUCTS
+        function showCart() {
+            cartContainer.innerHTML = "";
+            totalPrice = 0;
+
+            if (cart.length == 0) {
+                cartContainer.innerHTML = "<p class='empty-cart'>Your cart is empty.</p>";
+            }
+
+            for (let i = 0; i < cart.length; i++) {
+                let product = cart[i];
+
+                let price = Number(product.price.replace(/[^0-9]/g, ""));
+                totalPrice = totalPrice + price;
+
+                cartContainer.innerHTML = cartContainer.innerHTML +
+                    "<div class='cart-item'>" +
+                        "<img src='" + product.image + "' alt='" + product.name + "'>" +
+                        "<div class='cart-item-info'>" +
+                            "<p class='eyebrow'>PHOELO COLLECTION</p>" +
+                            "<h2>" + product.name + "</h2>" +
+                            "<p>" + product.type + "</p>" +
+                            "<span>" + product.price + "</span>" +
+                        "</div>" +
+                    "</div>";
+            }
+
+            document.getElementById("total-price").textContent = totalPrice.toLocaleString();
+        }
+
+        //  PLACE ORDER
+        document.getElementById("place-order").addEventListener("click", function() {
+            cart = [];
+            localStorage.removeItem("cart");
+            showCart();
+        });
+
+        showCart();
+    </script>
+</body>
+</html>
